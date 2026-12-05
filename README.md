@@ -16,6 +16,7 @@
 
 | 프로젝트 | 설명 |
 |---|---|
+| [📒 Claude와 함께 쓰는 추억 기록장](https://github.com/dev-joeysos/claude-memory-vault) | **2026.12** · 개인 프로젝트 · 대화 속 소중한 기억을 폰에서 Claude에게 말로 던지면 사람별로 정리해 주는 옵시디언 vault 템플릿 · Obsidian Git + Claude Code로 맥북 없이 폰 ↔ GitHub 양방향 동기화 |
 | [🍽️ 식음업장 메뉴 수요 예측](https://github.com/dev-joeysos/menu-sales-prediction) | **2025.08** · LG Aimers 7기 해커톤 · LightGBM 시계열 예측 · 281위 / 1,779명 |
 | [🚮 내쓰통](https://github.com/trashhcan/trashhcan-front) | **2024.11** · 멋쟁이사자처럼 중앙대 해커톤(중커톤) · 부담 없이 주고받는 "쓸모없는" 온라인 롤링페이퍼 · React 프론트엔드 · 배포 후 운영 종료 |
 | [🚭 위하담](https://github.com/LikeLion12-Hackathon-Ppusher/Frontend) | **2024.07 ~ 09** · 멋쟁이사자처럼 12기 해커톤 · 흡연구역·간접흡연 위험 구역을 알려 주는 지도 서비스 · React 프론트엔드 · 배포 후 운영 종료 |
